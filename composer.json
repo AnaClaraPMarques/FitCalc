@@ -1,0 +1,27 @@
+{
+    "name": "carla/fitcalc",
+    "description": "Calculadora de IMC",
+    "type": "project",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "carla/fitcalc": "FitCalc/",
+            "Controller\\": "Controller/",
+            "Model\\": "Model/"
+        },
+        "files": [
+            "Config/configuration.php"
+        ]
+    },
+    "authors": [
+        {
+            "name": "carlabsouza",
+            "email": "carla.b.souza@ba.estudante.senai.br"
+        }
+    ],
+    "minimum-stability": "dev",
+    "require": {
+        "php": "^8.3",
+        "ext-mbstring": "*"
+    }
+}
